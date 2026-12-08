@@ -1,49 +1,57 @@
 {
-  "last_updated": "2026-12-07T18:56:40Z",
+  "last_updated": "2026-12-08T17:59:09Z",
   "fear_greed": {
-    "value": 6,
+    "value": 7,
     "classification": "Extreme Fear"
   },
   "trending": [
+    {
+      "id": "official-trump",
+      "name": "Official Trump",
+      "symbol": "TRUMP",
+      "rank": 131,
+      "thumb": "https://coin-images.coingecko.com/coins/images/53746/standard/trump.png?1737171561",
+      "price_btc": 1.6234995324963763e-05
+    },
+    {
+      "id": "zetachain",
+      "name": "ZetaChain",
+      "symbol": "ZETA",
+      "rank": 216,
+      "thumb": "https://coin-images.coingecko.com/coins/images/26718/standard/Twitter_icon.png?1696525788",
+      "price_btc": 1.3666589823362886e-06
+    },
     {
       "id": "bitcoin",
       "name": "Bitcoin",
       "symbol": "BTC",
       "rank": 1,
       "thumb": "https://coin-images.coingecko.com/coins/images/1/standard/bitcoin.png?1696501400",
-      "price_btc": 0.9982951304425035
+      "price_btc": 0.9989088970668982
+    },
+    {
+      "id": "ethena",
+      "name": "Ethena",
+      "symbol": "ENA",
+      "rank": 55,
+      "thumb": "https://coin-images.coingecko.com/coins/images/36530/standard/ethena.png?1711701436",
+      "price_btc": 2.027086935778133e-06
     },
     {
       "id": "starknet",
       "name": "Starknet",
       "symbol": "STRK",
-      "rank": 100,
+      "rank": 102,
       "thumb": "https://coin-images.coingecko.com/coins/images/26433/standard/starknet.png?1696525507",
-      "price_btc": 1.1081558332988898e-06
+      "price_btc": 1.0662102783234229e-06
     },
     {
-      "id": "bittensor",
-      "name": "Bittensor",
-      "symbol": "TAO",
-      "rank": 41,
-      "thumb": "https://coin-images.coingecko.com/coins/images/28452/standard/ARUsPeNQ_400x400.jpeg?1696527447",
-      "price_btc": 0.0032161566263403667
-    },
-    {
-      "id": "official-trump",
-      "name": "Official Trump",
-      "symbol": "TRUMP",
-      "rank": 130,
-      "thumb": "https://coin-images.coingecko.com/coins/images/53746/standard/trump.png?1737171561",
-      "price_btc": 1.609962871092624e-05
-    },
-    {
-      "id": "bless-2",
-      "name": "Bless",
-      "symbol": "BLESS",
-      "rank": 400,
-      "thumb": "https://coin-images.coingecko.com/coins/images/69339/standard/Layer_1_%284%29.png?1758523043",
-      "price_btc": 5.045943186824997e-07
+      "id": "near",
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "rank": 22,
+      "thumb": "https://coin-images.coingecko.com/coins/images/10365/standard/near.jpg?1696510367",
+      "price_btc": 6.296070723085516e-05
     },
     {
       "id": "hyperliquid",
@@ -51,15 +59,7 @@
       "symbol": "HYPE",
       "rank": 10,
       "thumb": "https://coin-images.coingecko.com/coins/images/50882/standard/hyperliquid.jpg?1729431300",
-      "price_btc": 0.00122335882412771
-    },
-    {
-      "id": "pudgy-penguins",
-      "name": "Pudgy Penguins",
-      "symbol": "PENGU",
-      "rank": 135,
-      "thumb": "https://coin-images.coingecko.com/coins/images/52622/standard/PUDGY_PENGUINS_PENGU_PFP.png?1733809110",
-      "price_btc": 7.224515487110247e-08
+      "price_btc": 0.0012432290645705538
     }
   ],
   "top_coins": [
@@ -67,90 +67,90 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price_usd": 47686,
-      "market_cap_usd": 959452370055,
-      "change_24h": 3.68,
+      "price_usd": 46808,
+      "market_cap_usd": 941916916279,
+      "change_24h": -1.14,
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price_usd": 1461.51,
-      "market_cap_usd": 178720214525,
-      "change_24h": 1.39,
+      "price_usd": 1423.74,
+      "market_cap_usd": 174102189224,
+      "change_24h": -1.88,
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628"
     },
     {
       "id": "tether",
       "symbol": "USDT",
       "name": "Tether",
-      "price_usd": 0.999729,
-      "market_cap_usd": 172631092813,
-      "change_24h": 0.05,
+      "price_usd": 0.999439,
+      "market_cap_usd": 171796844240,
+      "change_24h": -0.01,
       "image": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661"
     },
     {
       "id": "usd-coin",
       "symbol": "USDC",
       "name": "USDC",
-      "price_usd": 0.999904,
-      "market_cap_usd": 69227798634,
-      "change_24h": 0.02,
+      "price_usd": 0.999727,
+      "market_cap_usd": 69432325772,
+      "change_24h": -0.01,
       "image": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602"
     },
     {
       "id": "binancecoin",
       "symbol": "BNB",
       "name": "BNB",
-      "price_usd": 452.02,
-      "market_cap_usd": 59433050014,
-      "change_24h": -1.02,
+      "price_usd": 442.93,
+      "market_cap_usd": 58249876229,
+      "change_24h": -1.72,
       "image": "https://coin-images.coingecko.com/coins/images/825/large/bnb-icon2_2x.png?1696501970"
     },
     {
       "id": "ripple",
       "symbol": "XRP",
       "name": "XRP",
-      "price_usd": 0.790886,
-      "market_cap_usd": 50247851999,
-      "change_24h": 2.91,
+      "price_usd": 0.794765,
+      "market_cap_usd": 50480797548,
+      "change_24h": 0.55,
       "image": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442"
     },
     {
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
-      "price_usd": 59.96,
-      "market_cap_usd": 35604414666,
-      "change_24h": -2.57,
+      "price_usd": 59.95,
+      "market_cap_usd": 35599335517,
+      "change_24h": -0.33,
       "image": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756"
     },
     {
       "id": "figure-heloc",
       "symbol": "FIGR_HELOC",
       "name": "Figure Heloc",
-      "price_usd": 1.019,
-      "market_cap_usd": 28275039282,
-      "change_24h": 0,
+      "price_usd": 1.059,
+      "market_cap_usd": 29369815527,
+      "change_24h": 3.86,
       "image": "https://coin-images.coingecko.com/coins/images/68480/large/figure.png?1755863954"
     },
     {
       "id": "tron",
       "symbol": "TRX",
       "name": "TRON",
-      "price_usd": 0.266139,
-      "market_cap_usd": 25308579269,
-      "change_24h": 1.22,
+      "price_usd": 0.267076,
+      "market_cap_usd": 25392872174,
+      "change_24h": 0.57,
       "image": "https://coin-images.coingecko.com/coins/images/1094/large/photo_2026-04-13_09-59-16.png?1776048311"
     },
     {
       "id": "hyperliquid",
       "symbol": "HYPE",
       "name": "Hyperliquid",
-      "price_usd": 58.48,
-      "market_cap_usd": 13896080274,
-      "change_24h": -5.9,
+      "price_usd": 58.56,
+      "market_cap_usd": 13911009401,
+      "change_24h": 0.83,
       "image": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300"
     }
   ]
